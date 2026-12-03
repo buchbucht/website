@@ -6,19 +6,52 @@
 <title>Buchbucht – Impressum &amp; Datenschutz</title>
 <meta name="robots" content="index,follow">
 <style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#2b2140;background:#fbf9ff}
-  h1{font-size:1.8rem;margin:0 0 4px}
-  h2{font-size:1.25rem;margin-top:2.2rem;border-bottom:2px solid #e8def6;padding-bottom:4px}
-  h3{font-size:1rem;margin-top:1.4rem}
-  .tag{color:#6b5a8a;margin:0 0 24px}
-  a{color:#6a3fb5}
-  footer{margin-top:48px;font-size:.85rem;color:#6b5a8a}
+  @font-face{font-family:Fredoka;src:url(fredoka-bold.ttf) format("truetype");font-weight:700;font-display:swap}
+  :root{--lav:#e8def6;--lav2:#f6f1fc;--ink:#2b2140;--pur:#5b3f99;--yel:#f9c66b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--lav2);line-height:1.6}
+  .hero{background:var(--lav);padding:48px 20px 40px;text-align:center}
+  .hero h1{font-family:Fredoka,system-ui,sans-serif;font-size:clamp(2.4rem,7vw,3.6rem);margin:0;color:var(--pur);letter-spacing:.5px}
+  .hero p.claim{font-size:1.15rem;margin:8px auto 28px;max-width:520px}
+  .book{display:flex;gap:28px;align-items:center;justify-content:center;flex-wrap:wrap;max-width:860px;margin:0 auto}
+  .book img{width:min(260px,70vw);border-radius:6px;box-shadow:0 14px 34px rgba(60,30,110,.28);transform:rotate(-2deg)}
+  .book .txt{max-width:380px;text-align:left}
+  .book h2{font-family:Fredoka,system-ui,sans-serif;font-size:1.6rem;margin:0 0 6px;border:0;padding:0}
+  .tag{display:inline-block;background:var(--yel);color:var(--ink);font-weight:700;border-radius:999px;padding:4px 14px;font-size:.9rem;margin-bottom:10px}
+  .social{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:30px auto 0}
+  .social a{background:#fff;color:var(--pur);text-decoration:none;font-weight:600;padding:9px 16px;border-radius:999px;box-shadow:0 2px 8px rgba(60,30,110,.12)}
+  .social a:hover{background:var(--pur);color:#fff}
+  nav.legal{text-align:center;margin:22px 0 0;font-size:.95rem}
+  nav.legal a{color:var(--pur);margin:0 10px}
+  main{max-width:760px;margin:0 auto;padding:24px 20px 40px;font-size:.95rem}
+  main h2{font-family:Fredoka,system-ui,sans-serif;color:var(--pur);font-size:1.5rem;margin-top:2.4rem;border-bottom:2px solid var(--lav);padding-bottom:4px}
+  main h3{font-size:1.05rem;margin-top:1.6rem}
+  main h4{font-size:.98rem;margin-top:1.2rem}
+  a{color:var(--pur)}
+  footer{text-align:center;font-size:.85rem;color:#6b5a8a;padding:24px}
 </style>
 </head>
 <body>
-<h1>Buchbucht</h1>
-<p class="tag">Kleiner Verlag für Mal- und Nachzeichenbücher</p>
-
+<header class="hero">
+  <h1>Buchbucht</h1>
+  <p class="claim">Nachzeichen- und Malbücher für ruhige Momente – Stift statt Bildschirm.</p>
+  <div class="book">
+    <img src="cover.jpg" alt="Cover Doing Doodles – Nachzeichnen &amp; Ausmalen, Band 1">
+    <div class="txt">
+      <span class="tag">Band 1</span>
+      <h2>Doing Doodles</h2>
+      <p>48 niedliche Motive zum Nachzeichnen und Ausmalen. Einfach den grauen Linien folgen – kein Talent nötig, nur ein Stift und ein ruhiger Abend.</p>
+    </div>
+  </div>
+  <div class="social">
+    <a href="https://www.instagram.com/buchbucht.verlag/" rel="noopener" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@buchbucht" rel="noopener" target="_blank">TikTok</a>
+    <a href="https://www.pinterest.com/buchbuchtverlag/" rel="noopener" target="_blank">Pinterest</a>
+    <a href="https://www.youtube.com/@BuchbuchtVerlag" rel="noopener" target="_blank">YouTube</a>
+  </div>
+  <nav class="legal"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></nav>
+</header>
+<main>
 <h2 id="impressum">Impressum</h2>
 <p>Angaben gemäß § 5 DDG</p>
 <p>Naom Mengistu – Buchbucht<br>
@@ -80,6 +113,7 @@ K&ouml;nigsberger Weg 8<br />
   <h3>6. Links zu Amazon</h3><p>Unsere B&uuml;cher werden &uuml;ber Amazon verkauft. Wenn Sie einem Link zu Amazon folgen, gelten die Datenschutzbestimmungen von Amazon.</p>
 <p>Quelle (Abschnitte 1&ndash;4): <a href="https://www.e-recht24.de">https://www.e-recht24.de</a></p>
 
-<footer>Stand: Dezember 2026</footer>
+</main>
+<footer>© 2026 Buchbucht · Stand: Dezember 2026</footer>
 </body>
 </html>
